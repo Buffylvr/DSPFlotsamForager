@@ -35,7 +35,7 @@
   <!-- CI (GitHub Actions, no game installed): compile against public reference packages instead of the local game.
        Nothing from them is copied to the output. -->
   <ItemGroup Condition="'$(CI)' == 'true'">
-    <PackageReference Include="DysonSphereProgram.GameLibs" Version="0.10.35.29145-r.0" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="DysonSphereProgram.GameLibs" Version="0.10.35.29642-r.0" ExcludeAssets="runtime" PrivateAssets="all" />
     <PackageReference Include="UnityEngine.Modules" Version="2022.3.62" ExcludeAssets="runtime" PrivateAssets="all" />
     <PackageReference Include="BepInEx.Core" Version="5.4.21" ExcludeAssets="runtime" PrivateAssets="all" />
   </ItemGroup>
