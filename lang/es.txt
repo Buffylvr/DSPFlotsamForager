@@ -1,0 +1,110 @@
+# FlotsamForager - español. Traducido por un modelo de lenguaje de IA, lo mejor posible.
+
+en: small celestial bodies
+tr: cuerpos celestes menores
+
+en: Found {0} of {1}.
+tr: Encontrados {0} de {1}.
+
+en: Target: {0}, {1}
+tr: Objetivo: {0}, {1}
+
+en: Clear
+tr: Borrar
+
+en: All
+tr: Todos
+
+en: Not found
+tr: No encontrados
+
+en: Found
+tr: Encontrados
+
+en: Ready to collect
+tr: Listos para recoger
+
+en: Star map: show all detected small celestial bodies
+tr: Mapa estelar: mostrar todos los cuerpos celestes menores detectados
+
+en: once only
+tr: solo una vez
+
+en: no cooldown
+tr: sin espera
+
+en: again after {0}
+tr: de nuevo tras {0}
+
+en: Each collection gives: {0} ({1}).
+tr: Cada recogida da: {0} ({1}).
+
+en: Object
+tr: Objeto
+
+en: State
+tr: Estado
+
+en: Distance
+tr: Distancia
+
+en: Near star
+tr: Estrella cercana
+
+en: Collect
+tr: Recoger
+
+en: Target
+tr: Fijar
+
+en: Go
+tr: Ir
+
+en: found
+tr: encontrado
+
+en: detected
+tr: detectado
+
+en: not found
+tr: no encontrado
+
+en: {0} ({1})
+tr: {0} ({1})
+
+en: collect now
+tr: recoger ya
+
+en: collected
+tr: recogido
+
+en: in {0}
+tr: en {0}
+
+en: ready
+tr: listo
+
+en: Nothing matches.
+tr: Ningún resultado.
+
+en: Showing the nearest {0} of {1}.
+tr: Los {0} más cercanos de {1}.
+
+en: {0} shown, nearest first. Collect within 500 m.
+tr: {0} mostrados, del más cercano al más lejano. Recoger a menos de 500 m.
+
+en: Close
+tr: Cerrar
+
+en: {0:0.0} AU
+tr: {0:0.0} UA
+
+en: {0:0.00} LY
+tr: {0:0.00} AL
+
+en: {0} min
+tr: {0} min
+
+en: {0} h {1:00} min
+tr: {0} h {1:00} min
+

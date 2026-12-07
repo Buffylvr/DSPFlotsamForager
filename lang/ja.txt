@@ -1,0 +1,110 @@
+# FlotsamForager - 日本語。AI 言語モデルによる翻訳（ベストエフォート）。
+
+en: small celestial bodies
+tr: 小天体
+
+en: Found {0} of {1}.
+tr: {1} 個中 {0} 個発見。
+
+en: Target: {0}, {1}
+tr: 目標：{0}、{1}
+
+en: Clear
+tr: 解除
+
+en: All
+tr: すべて
+
+en: Not found
+tr: 未発見
+
+en: Found
+tr: 発見済み
+
+en: Ready to collect
+tr: 回収可能
+
+en: Star map: show all detected small celestial bodies
+tr: 星図：探知済みの小天体をすべて表示
+
+en: once only
+tr: 1回のみ
+
+en: no cooldown
+tr: クールダウンなし
+
+en: again after {0}
+tr: {0} 後に再回収
+
+en: Each collection gives: {0} ({1}).
+tr: 回収ごとに：{0}（{1}）
+
+en: Object
+tr: 対象
+
+en: State
+tr: 状態
+
+en: Distance
+tr: 距離
+
+en: Near star
+tr: 近くの恒星
+
+en: Collect
+tr: 回収
+
+en: Target
+tr: 目標設定
+
+en: Go
+tr: 移動
+
+en: found
+tr: 発見済み
+
+en: detected
+tr: 探知済み
+
+en: not found
+tr: 未発見
+
+en: {0} ({1})
+tr: {0}（{1}）
+
+en: collect now
+tr: 今すぐ回収
+
+en: collected
+tr: 回収済み
+
+en: in {0}
+tr: あと {0}
+
+en: ready
+tr: 準備完了
+
+en: Nothing matches.
+tr: 該当なし。
+
+en: Showing the nearest {0} of {1}.
+tr: {1} 個中、近い順に {0} 個を表示。
+
+en: {0} shown, nearest first. Collect within 500 m.
+tr: {0} 個を近い順に表示。500 m 以内で回収。
+
+en: Close
+tr: 閉じる
+
+en: {0:0.0} AU
+tr: {0:0.0} AU
+
+en: {0:0.00} LY
+tr: {0:0.00} 光年
+
+en: {0} min
+tr: {0} 分
+
+en: {0} h {1:00} min
+tr: {0} 時間 {1:00} 分
+

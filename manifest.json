@@ -1,0 +1,9 @@
+{
+  "name": "FlotsamForager",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Buffylvr/DSPFlotsamForager",
+  "description": "Find the drifting space objects (derelict freighters, space stations, meteorites, black monoliths, cosmic messages): all targets, found or not, distance, cooldowns, and one-click navigation like a planet. Ctrl+Shift+N.",
+  "dependencies": [
+    "xiaoye97-BepInEx-5.4.17"
+  ]
+}

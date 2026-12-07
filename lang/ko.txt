@@ -1,0 +1,110 @@
+# FlotsamForager - 한국어. AI 언어 모델 번역(최선을 다한 번역).
+
+en: small celestial bodies
+tr: 소천체
+
+en: Found {0} of {1}.
+tr: {1}개 중 {0}개 발견.
+
+en: Target: {0}, {1}
+tr: 목표: {0}, {1}
+
+en: Clear
+tr: 해제
+
+en: All
+tr: 전체
+
+en: Not found
+tr: 미발견
+
+en: Found
+tr: 발견됨
+
+en: Ready to collect
+tr: 수집 가능
+
+en: Star map: show all detected small celestial bodies
+tr: 성도: 탐지된 소천체 모두 표시
+
+en: once only
+tr: 1회만
+
+en: no cooldown
+tr: 재사용 대기 없음
+
+en: again after {0}
+tr: {0} 후 다시
+
+en: Each collection gives: {0} ({1}).
+tr: 수집할 때마다: {0} ({1}).
+
+en: Object
+tr: 대상
+
+en: State
+tr: 상태
+
+en: Distance
+tr: 거리
+
+en: Near star
+tr: 가까운 항성
+
+en: Collect
+tr: 수집
+
+en: Target
+tr: 목표 지정
+
+en: Go
+tr: 이동
+
+en: found
+tr: 발견됨
+
+en: detected
+tr: 탐지됨
+
+en: not found
+tr: 미발견
+
+en: {0} ({1})
+tr: {0} ({1})
+
+en: collect now
+tr: 지금 수집
+
+en: collected
+tr: 수집됨
+
+en: in {0}
+tr: {0} 후
+
+en: ready
+tr: 준비됨
+
+en: Nothing matches.
+tr: 해당 항목 없음.
+
+en: Showing the nearest {0} of {1}.
+tr: {1}개 중 가장 가까운 {0}개 표시.
+
+en: {0} shown, nearest first. Collect within 500 m.
+tr: {0}개 표시, 가까운 순. 500 m 이내에서 수집.
+
+en: Close
+tr: 닫기
+
+en: {0:0.0} AU
+tr: {0:0.0} AU
+
+en: {0:0.00} LY
+tr: {0:0.00} 광년
+
+en: {0} min
+tr: {0}분
+
+en: {0} h {1:00} min
+tr: {0}시간 {1:00}분
+

@@ -1,0 +1,110 @@
+# FlotsamForager - русский. Переведено языковой моделью ИИ, насколько возможно.
+
+en: small celestial bodies
+tr: малые небесные тела
+
+en: Found {0} of {1}.
+tr: Найдено {0} из {1}.
+
+en: Target: {0}, {1}
+tr: Цель: {0}, {1}
+
+en: Clear
+tr: Сбросить
+
+en: All
+tr: Все
+
+en: Not found
+tr: Не найдены
+
+en: Found
+tr: Найдены
+
+en: Ready to collect
+tr: Можно собрать
+
+en: Star map: show all detected small celestial bodies
+tr: Звёздная карта: показывать все обнаруженные малые небесные тела
+
+en: once only
+tr: только один раз
+
+en: no cooldown
+tr: без перезарядки
+
+en: again after {0}
+tr: снова через {0}
+
+en: Each collection gives: {0} ({1}).
+tr: Каждый сбор даёт: {0} ({1}).
+
+en: Object
+tr: Объект
+
+en: State
+tr: Состояние
+
+en: Distance
+tr: Расстояние
+
+en: Near star
+tr: Ближайшая звезда
+
+en: Collect
+tr: Сбор
+
+en: Target
+tr: Цель
+
+en: Go
+tr: Лететь
+
+en: found
+tr: найден
+
+en: detected
+tr: обнаружен
+
+en: not found
+tr: не найден
+
+en: {0} ({1})
+tr: {0} ({1})
+
+en: collect now
+tr: собрать сейчас
+
+en: collected
+tr: собрано
+
+en: in {0}
+tr: через {0}
+
+en: ready
+tr: готово
+
+en: Nothing matches.
+tr: Ничего не найдено.
+
+en: Showing the nearest {0} of {1}.
+tr: Ближайшие {0} из {1}.
+
+en: {0} shown, nearest first. Collect within 500 m.
+tr: Показано: {0}, ближайшие первыми. Сбор в пределах 500 м.
+
+en: Close
+tr: Закрыть
+
+en: {0:0.0} AU
+tr: {0:0.0} а. е.
+
+en: {0:0.00} LY
+tr: {0:0.00} св. г.
+
+en: {0} min
+tr: {0} мин
+
+en: {0} h {1:00} min
+tr: {0} ч {1:00} мин
+

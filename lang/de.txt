@@ -1,0 +1,110 @@
+# FlotsamForager - Deutsch. Von einem KI-Sprachmodell übersetzt, nach bestem Bemühen.
+
+en: small celestial bodies
+tr: kleine Himmelskörper
+
+en: Found {0} of {1}.
+tr: {0} von {1} gefunden.
+
+en: Target: {0}, {1}
+tr: Ziel: {0}, {1}
+
+en: Clear
+tr: Löschen
+
+en: All
+tr: Alle
+
+en: Not found
+tr: Nicht gefunden
+
+en: Found
+tr: Gefunden
+
+en: Ready to collect
+tr: Bereit zum Sammeln
+
+en: Star map: show all detected small celestial bodies
+tr: Sternkarte: alle entdeckten kleinen Himmelskörper zeigen
+
+en: once only
+tr: nur einmal
+
+en: no cooldown
+tr: keine Abklingzeit
+
+en: again after {0}
+tr: wieder nach {0}
+
+en: Each collection gives: {0} ({1}).
+tr: Jede Sammlung gibt: {0} ({1}).
+
+en: Object
+tr: Objekt
+
+en: State
+tr: Status
+
+en: Distance
+tr: Entfernung
+
+en: Near star
+tr: Nächster Stern
+
+en: Collect
+tr: Sammeln
+
+en: Target
+tr: Anvisieren
+
+en: Go
+tr: Los
+
+en: found
+tr: gefunden
+
+en: detected
+tr: entdeckt
+
+en: not found
+tr: nicht gefunden
+
+en: {0} ({1})
+tr: {0} ({1})
+
+en: collect now
+tr: jetzt sammeln
+
+en: collected
+tr: gesammelt
+
+en: in {0}
+tr: in {0}
+
+en: ready
+tr: bereit
+
+en: Nothing matches.
+tr: Keine Treffer.
+
+en: Showing the nearest {0} of {1}.
+tr: Die nächsten {0} von {1}.
+
+en: {0} shown, nearest first. Collect within 500 m.
+tr: {0} angezeigt, nächste zuerst. Sammeln innerhalb von 500 m.
+
+en: Close
+tr: Schließen
+
+en: {0:0.0} AU
+tr: {0:0.0} AE
+
+en: {0:0.00} LY
+tr: {0:0.00} Lj
+
+en: {0} min
+tr: {0} Min.
+
+en: {0} h {1:00} min
+tr: {0} Std. {1:00} Min.
+

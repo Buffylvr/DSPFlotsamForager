@@ -1,0 +1,110 @@
+# FlotsamForager - français. Traduit par un modèle de langage IA, au mieux.
+
+en: small celestial bodies
+tr: petits corps célestes
+
+en: Found {0} of {1}.
+tr: {0} trouvés sur {1}.
+
+en: Target: {0}, {1}
+tr: Cible : {0}, {1}
+
+en: Clear
+tr: Effacer
+
+en: All
+tr: Tout
+
+en: Not found
+tr: Non trouvés
+
+en: Found
+tr: Trouvés
+
+en: Ready to collect
+tr: Prêts à collecter
+
+en: Star map: show all detected small celestial bodies
+tr: Carte stellaire : afficher tous les petits corps célestes détectés
+
+en: once only
+tr: une seule fois
+
+en: no cooldown
+tr: sans délai
+
+en: again after {0}
+tr: de nouveau après {0}
+
+en: Each collection gives: {0} ({1}).
+tr: Chaque collecte donne : {0} ({1}).
+
+en: Object
+tr: Objet
+
+en: State
+tr: État
+
+en: Distance
+tr: Distance
+
+en: Near star
+tr: Étoile proche
+
+en: Collect
+tr: Collecte
+
+en: Target
+tr: Cibler
+
+en: Go
+tr: Aller
+
+en: found
+tr: trouvé
+
+en: detected
+tr: détecté
+
+en: not found
+tr: non trouvé
+
+en: {0} ({1})
+tr: {0} ({1})
+
+en: collect now
+tr: à collecter
+
+en: collected
+tr: collecté
+
+en: in {0}
+tr: dans {0}
+
+en: ready
+tr: prêt
+
+en: Nothing matches.
+tr: Aucun résultat.
+
+en: Showing the nearest {0} of {1}.
+tr: Les {0} plus proches sur {1}.
+
+en: {0} shown, nearest first. Collect within 500 m.
+tr: {0} affichés, du plus proche au plus lointain. Collecte à moins de 500 m.
+
+en: Close
+tr: Fermer
+
+en: {0:0.0} AU
+tr: {0:0.0} UA
+
+en: {0:0.00} LY
+tr: {0:0.00} AL
+
+en: {0} min
+tr: {0} min
+
+en: {0} h {1:00} min
+tr: {0} h {1:00} min
+
