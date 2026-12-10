@@ -1,5 +1,6 @@
 using System;
 using BepInEx;
+using HarmonyLib;
 using BepInEx.Configuration;
 using BepInEx.Logging;
 using UnityEngine;
@@ -21,7 +22,7 @@ namespace FlotsamForager
     {
         public const string Guid = "buffylvr.dsp.flotsamforager";
         public const string Name = "FlotsamForager";
-        public const string Version = "1.0.0";
+        public const string Version = "1.0.1";
         private const string ZhNote = "\n（中文由 AI 语言模型生成，作者不懂中文。）";
 
         internal static ManualLogSource Log;
@@ -44,7 +45,13 @@ namespace FlotsamForager
                 + "0 全部，1 尚未发现，2 已发现，3 可收集。由窗口设置。" + ZhNote);
             UiScale = Mathf.Clamp(uiScale.Value, 0.5f, 3f);
             uiScale.SettingChanged += (s, e) => UiScale = Mathf.Clamp(uiScale.Value, 0.5f, 3f);
+            harmony = new Harmony(Guid);
+            harmony.PatchAll(typeof(EscapeClose));
         }
+
+        private Harmony harmony;
+
+        private void OnDestroy() => harmony?.UnpatchSelf();
 
         private void Update()
         {

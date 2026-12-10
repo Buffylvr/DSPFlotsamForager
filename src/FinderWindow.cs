@@ -27,6 +27,8 @@ namespace FlotsamForager
 
         private static float Scale => Mathf.Max(0.5f, Plugin.UiScale);
 
+        public static bool Open => open;
+
         public static void Toggle()
         {
             open = !open;

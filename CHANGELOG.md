@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1
+- Escape closes the Flotsam Forager window first, before any game window.
+
 ## 1.0.0
 - First release: a window (Ctrl+Shift+N) listing every small celestial body in the galaxy (derelict freighters,
   space stations, meteorites, black monoliths, cosmic messages, the Dark Fog communicator), nearest first.
